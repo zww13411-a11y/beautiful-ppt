@@ -1,0 +1,18 @@
+# beautiful-ppt — 输出文件
+*.html
+!examples/*.html
+
+# Node
+node_modules/
+build/node_modules/
+build/package-lock.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Preview temp files
+.preview_*

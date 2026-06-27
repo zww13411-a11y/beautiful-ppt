@@ -1,0 +1,10 @@
+{
+  "name": "beautiful-ppt-echarts",
+  "private": true,
+  "scripts": {
+    "build": "npx esbuild echarts-inline.js --bundle --minify --format=iife --outfile=echarts-inline.min.js --external:none"
+  },
+  "dependencies": {
+    "echarts": "^5.6.0"
+  }
+}
